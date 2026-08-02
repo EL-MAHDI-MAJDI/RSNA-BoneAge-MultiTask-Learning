@@ -1,0 +1,3 @@
+model: inceptionv3
+pretrained: true
+num_epochs: 50
